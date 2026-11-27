@@ -89,3 +89,9 @@ Ver `references/prompts-prontos.md`.
 - `references/criterios-de-arte.md`: critérios e melhorias do Obsidian.
 - Link de aprovação: skill `link-aprovacao-jamilly` (modelo em código, e-mails e logos por cliente).
 - Conectores duplicados: usar o que responde primeiro e ignorar a cópia; se falhar, seguir por caminho alternativo sem pedir passo manual.
+
+## 11. Critérios e materiais completos (ler antes de produzir)
+- `references/criterios-de-arte.md`: espaço e margens, enquadramento, layout e alinhamento, tipografia, cor, tipos de asset e regras do designer, com a origem de cada regra (notas dos clientes no Obsidian).
+- `references/criterios-por-cliente.md`: resumo das regras de Italínea Pétala, Criare, Todeschini, Trac-Vel, Perfil CG, Le Boutique, Eletromegaluz, Jamil e Renan.
+- `references/materiais-completos.md`: cada material com passo a passo, critérios de composição, dicas e prompt completo.
+- Vídeo: usar as skills do curso `video-pro-*` (direção criativa, cortes e ritmo, legendas, tipografia, recortes, 3D, acabamento). O pedido segue os 5 blocos do curso (Material, Objetivo, Execução, Identidade, Limites); cortar silêncio com respiro e mapa de cortes aprovado antes, sem corte bruto e sem exportar antes do OK.

@@ -1,6 +1,6 @@
 # Skills V4 para Claude
 
-17 skills do fluxo diário: social media, tráfego, vídeo, LPs, links de aprovação, Obsidian e gestão.
+24 skills do fluxo diário: social media, tráfego, vídeo, LPs, links de aprovação, Obsidian e gestão.
 Guia visual com passo a passo e prompts: https://claude.ai/artifact/PaF1yFaygkEUvFfnmgavL1
 
 ## Instalar tudo (Claude Code, recomendado)
@@ -33,6 +33,7 @@ Uma skill: `.\instalar-<nome>.ps1`. Depois abra uma nova sessão do Claude.
 | abrir-task-criativo-jamilly | Task de criativos no Ekyte |
 | fca-semanal-jamilly | FCA semanal no Looply |
 | vpia-direcao-de-edicao, vpia-cortes-precisos, vpia-legendas-que-prendem, vpia-motion-e-insercoes, vpia-preparo-e-cor, vpia-trilha-e-mixagem, vpia-entrega-com-checklist | Método de vídeo |
+| video-pro-direcao-criativa, video-pro-cortes-ritmo, video-pro-legendas, video-pro-tipografia, video-pro-recortes-camadas, video-pro-3d, video-pro-acabamento | Skills do curso Vídeo Pro IA (Remotion): direção, cortes com respiro, legendas, tipografia, recortes, 3D e revisão |
 | greatpages-lp | LP em bloco único para GreatPages |
 | site-premium | Site animado Next.js + GSAP + Lenis + 3D |
 | site-motion-componentes | Componentes de motion para LPs |
