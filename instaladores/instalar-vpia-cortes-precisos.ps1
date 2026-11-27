@@ -1,0 +1,14 @@
+﻿$ErrorActionPreference = 'Stop'
+$base = Join-Path $env:USERPROFILE '.claude\skills'
+$files = @{}
+$files['vpia-cortes-precisos\SKILL.md'] = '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'
+foreach ($k in $files.Keys) {
+  $p = Join-Path $base $k
+  New-Item -ItemType Directory -Force -Path (Split-Path $p) | Out-Null
+  $ms = New-Object IO.MemoryStream(,[Convert]::FromBase64String($files[$k]))
+  $gz = New-Object IO.Compression.GzipStream($ms,[IO.Compression.CompressionMode]::Decompress)
+  $o = New-Object IO.MemoryStream
+  $gz.CopyTo($o)
+  [IO.File]::WriteAllBytes($p,$o.ToArray())
+}
+Write-Host 'Skill instalada: vpia-cortes-precisos. Abra uma nova sessao do Claude para usar /vpia-cortes-precisos'

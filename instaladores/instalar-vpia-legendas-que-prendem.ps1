@@ -1,0 +1,14 @@
+﻿$ErrorActionPreference = 'Stop'
+$base = Join-Path $env:USERPROFILE '.claude\skills'
+$files = @{}
+$files['vpia-legendas-que-prendem\SKILL.md'] = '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'
+foreach ($k in $files.Keys) {
+  $p = Join-Path $base $k
+  New-Item -ItemType Directory -Force -Path (Split-Path $p) | Out-Null
+  $ms = New-Object IO.MemoryStream(,[Convert]::FromBase64String($files[$k]))
+  $gz = New-Object IO.Compression.GzipStream($ms,[IO.Compression.CompressionMode]::Decompress)
+  $o = New-Object IO.MemoryStream
+  $gz.CopyTo($o)
+  [IO.File]::WriteAllBytes($p,$o.ToArray())
+}
+Write-Host 'Skill instalada: vpia-legendas-que-prendem. Abra uma nova sessao do Claude para usar /vpia-legendas-que-prendem'

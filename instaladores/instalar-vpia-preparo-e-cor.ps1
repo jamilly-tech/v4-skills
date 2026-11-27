@@ -1,0 +1,14 @@
+﻿$ErrorActionPreference = 'Stop'
+$base = Join-Path $env:USERPROFILE '.claude\skills'
+$files = @{}
+$files['vpia-preparo-e-cor\SKILL.md'] = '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'
+foreach ($k in $files.Keys) {
+  $p = Join-Path $base $k
+  New-Item -ItemType Directory -Force -Path (Split-Path $p) | Out-Null
+  $ms = New-Object IO.MemoryStream(,[Convert]::FromBase64String($files[$k]))
+  $gz = New-Object IO.Compression.GzipStream($ms,[IO.Compression.CompressionMode]::Decompress)
+  $o = New-Object IO.MemoryStream
+  $gz.CopyTo($o)
+  [IO.File]::WriteAllBytes($p,$o.ToArray())
+}
+Write-Host 'Skill instalada: vpia-preparo-e-cor. Abra uma nova sessao do Claude para usar /vpia-preparo-e-cor'

@@ -1,0 +1,14 @@
+﻿$ErrorActionPreference = 'Stop'
+$base = Join-Path $env:USERPROFILE '.claude\skills'
+$files = @{}
+$files['vpia-entrega-com-checklist\SKILL.md'] = 'H4sIAAAAAAAC/21WTW7cNhTe6xQPzmZmqhFsxy1ab4pB4qBBGrtN3BRFUSDPEmeGrkgqpCQYXqUH6K4XMLoIusgq6CZb3aQn6fdIaeI4AQxLI1F8P9/P43K5zCwbdUx9o3mpbOvVhpelM8tyq8rfax3arFKh9LpptbPH9HT4p3WVoxfD20o5+sE7eryihj2TV70O7HMqnfd6oz0pGnf01Mf1gYIyWNh6vuB66wp6MIWhtbZcU6XoVce1rhh3s1ZdtS4n74Jchpuu0rgGbUvvrOac1s4bbt08BVXDm+FvR2F4R0gRkcutwwtDjXcXtTL4oFc+yBrbGeW5whPrjJLl7F91undIunZlymTMntbDTanjEy637Av6KeDWtircWuVj4q86NRWbywOLnZFDrbFKUaMqtIUvuyDfzvaspLLWpevowpm9nPZMVzHpENzenPB03KEzpDxajbBeNarVvsiWwC67RydjjlLmDjOafRaneZadjcnFJqnQDjfSHNu6KVTDCN6hKx92K+iZQCu5Xjge4VUkn6hxD2THlfQuVmTUlZId5P0l3q6dJkaYHmsKJH3vLuxZtlicC9aLRbakX+k3OlV22xlGOjX3IFcMALSEP1wqSXjNdSspJwhDDP4eqIJlpbNr5XXlQvHRfuAE9yrEUmb/vf5rjk8DRZYBSsZdzdMX36uNslVqLAfUFAwuYz5xNRLAaqT+2PBGmTu5p20puAsvvYocJmRv01uDnFHFFO28Q/sqoRIuEo49woteNl0M5yauF3c6pGNwwUGXaJGwRlja4n5Xitu4JBCkUO3omKNlkQa1imUMf4i+dmW8cNdYKcoGlOi1W0rBQmPZQtUd3k0Rng7vA8ITZK2vpALq3XVCq9Kh6Vq+AwSywUalNKGKGoV2neS+1kZENfY55vVMt8Z90t2kbnGe2DnDOqC30LqrO1B8ejbFfRTtBYFu67ELTLMH5yv4grZb1fKUQa1N4+Yx+ir5wi7+owQDiRSDxIqeI8oG3Wh2sP/1/tXBN4f7Ocn/K/md09GT+ZTId8XhV0f0Ba1WD8S1TMPt8LZXMTd6bEPLG88mp19cd95dQGD0M9AMq6ZBOqsQIBqkOclYowztxSHQcnVNi4VsE5wRVVDLhu3W3QJsscg/da6kyR8/41ZqNKssOyjo3LMNwkIAx0kZWDfceC3EPkbsBMpiQbM1SKukm62STqLexWJyYbyXn8kfxPA+erAWHukNvHSxKLJDjAjxm0uOVBVvKdnqYNLikjtxK7dzeGQZZQcilFCGVB6V9y2tYiEES3FBJ9Aqxh61ogs4vssn9/JqzcMbmIETIeKvTk4AKt0XK7QVrOUa7fHaxN7fGjVx8CVCR0iijM3YcQhHNU6HPPqTFldL+kMTY9xp57voFtlRQXunHw+LJC5wtt5ifnMiBsBtnGB3KL2/v2tLtMRS9C9p4ClWbSHXW2OzoBhA2z6CX6m10u1o1ycyfKTf0wACIZ5LL6Mr3p69axnrHVUdQoKPCsUCePbC40rzBn7bauwEbAGsiW+AVmhU1LH0bYzEusvBHsFMOrnVzfAOP5G985Hq9oMLlJ2PilRXTS27j3vIyQX2qzvU1tmSd9B+Ip8WNUf2Y7b4FrPcSlLYdmzACzk2/BsxHEWTQc6ncohQFEsd38/6/QO4yf6h/Ls/nwLHKYBjlOp5lGo6hqTNOiXmcCoHETFcd0wvT8+entDDM8zvPx+enNGS4C+tjE/THL2U1c+57qXOdGyCeGwVyY3phhndsxaUUYBIHvRwVEefBP7jQSeQE7Ja8U0ghmba5EOchCOzV6wG207HNXhKrEbaasXvdhMrCvBSpem0wmFBUovSl+8Ts6cTBhwERyyLkTQ7epLvToZYFz0c1y/JaNuBq/Mi+x+E3Hk2owoAAA=='
+foreach ($k in $files.Keys) {
+  $p = Join-Path $base $k
+  New-Item -ItemType Directory -Force -Path (Split-Path $p) | Out-Null
+  $ms = New-Object IO.MemoryStream(,[Convert]::FromBase64String($files[$k]))
+  $gz = New-Object IO.Compression.GzipStream($ms,[IO.Compression.CompressionMode]::Decompress)
+  $o = New-Object IO.MemoryStream
+  $gz.CopyTo($o)
+  [IO.File]::WriteAllBytes($p,$o.ToArray())
+}
+Write-Host 'Skill instalada: vpia-entrega-com-checklist. Abra uma nova sessao do Claude para usar /vpia-entrega-com-checklist'

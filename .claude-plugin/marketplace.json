@@ -1,0 +1,11 @@
+{
+  "name": "v4",
+  "owner": { "name": "Jamilly Barros" },
+  "plugins": [
+    {
+      "name": "v4-skills",
+      "source": "./",
+      "description": "Skills do fluxo V4 com Claude: social media, tráfego, vídeo, LPs, links de aprovação e Obsidian."
+    }
+  ]
+}
