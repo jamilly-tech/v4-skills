@@ -124,3 +124,159 @@ Mexa SOMENTE no que foi pedido; "remover" é apagar; não redesenhar geometria n
 ```
 /fluxo-v4-jamilly Fechamento do dia. Atualize o Obsidian: reuniões de hoje (Calendar + notas), o que cada cliente aprovou ou pediu, pendências e próximos passos, e qualquer aprendizado novo de arte em 3 Feedbacks. Liste o que ficou aguardando retorno.
 ```
+
+
+## Vídeo: quatro situações (Método Vídeo Pro IA + retenção)
+Skills: vpia-direcao-de-edicao, vpia-preparo-e-cor, vpia-cortes-precisos, vpia-legendas-que-prendem, vpia-motion-e-insercoes, vpia-trilha-e-mixagem, vpia-entrega-com-checklist. Dicas de retenção vêm de artigos e análises de criadores internacionais (terceiros); valide no gráfico de retenção.
+
+### Cliente com roteiro (Sonnet médio (Opus baixo se for longo), 9:16 reels ou 16:9 YouTube)
+**Separe antes:** Pasta do cliente com os takes (vídeo e voz); Roteiro aprovado (ordem e texto); Vídeo de referência de estilo (se tiver); Logo, paleta, fonte e card de contato; Sons do cliente (pop, clique), se houver; Duração alvo e formato.
+
+**Passo a passo**
+1. Mapear a pasta: Classifique cada arquivo: take principal, voz separada, referência, B-roll, marca, sons. Referência citada e ausente: pergunte; nunca invente o estilo.
+2. Ler a referência como receita: Anote em números: palavras por bloco, posição da legenda, tempo entre cortes, zooms por minuto, dB da música, final.
+3. Plano curto: Objetivo, formato, ordem das falas conforme o roteiro, onde entram zoom, B-roll e telas de motion.
+4. Preparar o material: iPhone 4K HDR vira 1080x1920 SDR leve no ffmpeg; B-roll pesado vira 1080p; correção de cor sutil.
+5. Transcrever: Whisper large-v3 com tempo por palavra; cada palavra tem índice.
+6. Cortes precisos: Última versão completa de cada frase; corte no silêncio (janela de 150 ms); pausas acima de 0,3 s viram cerca de 0,16 s.
+7. Conferir os cortes: Transcreva o áudio editado de novo e leia: sobrou repetição? comeu palavra?
+8. Legenda: 2 a 5 palavras por bloco, 2 linhas no máximo, mesmas palavras da fala, nunca sobre o rosto.
+9. Inserções presas à fala: Zoom, B-roll, tela de motion e card final ancorados em frases da transcrição.
+10. Trilha e mixagem: Voz a -14 LUFS, música 18 a 25 dB abaixo, ducking, efeitos a 20% da voz.
+11. Checklist e entrega: Assistir inteiro com som no tamanho do celular; versão numerada v01; salvar onde a pessoa vai achar.
+
+**Dicas**
+- Edição boa começa com decisão clara, não com efeito: plano curto antes de abrir o editor.
+- Referência vira número ("legenda de até 2 linhas a 70% da altura"), nunca adjetivo ("dinâmico").
+- Câmera parada por padrão; 2 a 3 zooms suaves por minuto, nos momentos de impacto, com whoosh.
+- Corte bom é o que ninguém percebe: corte no silêncio e confira transcrevendo de novo.
+- Uma legenda só por vídeo e 1 palavra-chave em destaque por frase importante.
+- Voz manda: música a 18 a 25 dB abaixo; confira no fone e no alto-falante do celular.
+- Nada de travessão na tela, nenhum texto sobre o rosto, só o logo do cliente.
+- Versões v01, v02, v03; nunca sobrescreva uma entregue. Ajuste: trecho + problema + o que muda + o que fica igual.
+- Mesma correção falhou duas vezes: pare e diagnostique, não refaça no escuro.
+- Gancho: nos primeiros 3 segundos mostre o resultado ou a promessa; em vídeo longo, mostre a promessa em ação nos primeiros 30 segundos.
+- Quebra de padrão (mudar plano, zoom, gráfico ou B-roll) a cada 1 a 3 s em reels e a cada 10 a 30 s em vídeo longo; confira o gráfico de retenção no Studio e ajuste.
+- Alterne plano aberto, médio e fechado: em reels, troque o enquadramento a cada 1 a 2 s.
+- J-cut e L-cut: o áudio entra antes da imagem (J) ou continua depois dela (L). Corte a imagem quando a pessoa precisa de informação nova; separe áudio e vídeo e use crossfade no áudio.
+- Retention editing: o que PRENDE (gancho) e o que MANTÉM (informação nova de forma progressiva). Corte enrolação e ordene por causa e efeito.
+- Legenda palavra por palavra com cor de destaque na palavra-chave e punch-in nas palavras fortes (linha Hormozi). Sobre efeito sonoro as fontes divergem: teste com e sem.
+
+**Prompt**
+```
+/vpia-direcao-de-edicao Vídeo para [cliente] com roteiro.
+Pasta: [caminho]. Roteiro: [caminho]. Referência de estilo: [caminho | não tem]. Marca (logo, paleta, fonte, card): [caminho]. Formato: [9:16 | 16:9]. Duração alvo: [s]. Legenda: [pílula na palavra ativa | digitação | duas linhas | minúscula].
+Siga o Método Vídeo Pro IA, nesta ordem:
+1) Mapeie a pasta (take, voz, referência, B-roll, marca, sons). Se a referência citada não estiver na pasta, pergunte antes.
+2) Leia a referência como receita, em números, e me mostre um plano curto (objetivo, formato, ordem do roteiro, onde entram zoom, B-roll e telas de motion). Defina o gancho (resultado ou promessa nos primeiros 3 s; em vídeo longo, promessa em ação nos primeiros 30 s) e a cadência de quebra de padrão (reels: a cada 1 a 3 s, alternando plano aberto, médio e fechado; longo: a cada 10 a 30 s). Espere meu OK.
+3) Prepare o material (vpia-preparo-e-cor): iPhone HDR para 1080x1920 SDR, B-roll em 1080p, cor sutil e natural.
+4) Transcreva com tempo por palavra e corte (vpia-cortes-precisos): última versão completa de cada frase, corte no silêncio, pausas acima de 0,3 s para cerca de 0,16 s, limiar de -45 dB; use J-cut e L-cut (áudio entra antes ou sai depois da imagem, com crossfade) para a fala fluir; ordene por causa e efeito e corte enrolação; confira transcrevendo de novo.
+5) Legenda (vpia-legendas-que-prendem): 2 a 5 palavras por bloco, máximo 2 linhas, mesmas palavras da fala, margem de 110 px, nunca sobre o rosto, 1 palavra-chave por frase.
+6) Inserções (vpia-motion-e-insercoes): câmera parada, 2 a 3 zooms por minuto com whoosh, B-roll e telas de motion da marca presas a frases da transcrição, card final.
+7) Trilha e mixagem (vpia-trilha-e-mixagem): voz a -14 LUFS, música 18 a 25 dB abaixo, ducking, efeitos a 20%.
+8) Entrega (vpia-entrega-com-checklist): checklist completo, assista inteiro, versão v01, salve ao lado dos originais. Depois de publicar, leia o gráfico de retenção e me diga onde cai para ajustarmos.
+Regras: só material e logo do cliente; sem travessão na tela; nada sobre o rosto. CapCut: fechado, backup com timestamp, projeto novo, verificação por Python.
+```
+
+### Cliente sem roteiro (Sonnet médio ou Opus baixo, 9:16 ou 16:9)
+**Separe antes:** Pasta de vídeos soltos (Drive ou PC); Objetivo do vídeo e público; Marca do cliente; Referência de estilo, se tiver.
+
+**Passo a passo**
+1. Inventário: Liste cada arquivo: duração, quem fala, assunto, qualidade de áudio.
+2. Transcrever tudo: Whisper com tempo por palavra em todos os arquivos.
+3. Agrupar por tema: Junte trechos do mesmo assunto; descarte repetição e conversa fora do tema.
+4. Roteirizar: Proponha um roteiro: gancho, desenvolvimento, prova, chamada para ação, usando só falas reais do cliente (skill de roteirização do GitHub).
+5. Numerar: Cada trecho recebe um número de uso e a ordem; título do vídeo.
+6. Avaliar: Ordem e temática fazem sentido? Há buraco de informação? Falta algum trecho a gravar?
+7. Parar e aprovar: Mostre a ordem para você aprovar antes de editar.
+8. Seguir o fluxo com roteiro: Depois do OK, repita os passos do fluxo "Cliente com roteiro".
+
+**Dicas**
+- Primeiro organize por número de uso; só depois edite.
+- Roteiro só com falas reais do cliente: não invente frase que ele não disse.
+- Se a ordem não faz sentido, diga qual gravação falta em vez de forçar.
+- Mapeie a pasta antes (take, voz, B-roll, marca) e confirme qual é o take principal quando houver dois.
+- Cada vídeo tem um objetivo único: o que a pessoa sente ou faz no fim.
+- Todas as dicas de corte, legenda, trilha, checklist e retenção do fluxo com roteiro valem aqui.
+- Escolha o gancho entre as falas reais: a frase mais forte vai para os primeiros 3 s, mesmo que esteja no meio da gravação.
+- Ordene por causa e efeito e traga informação nova de forma progressiva: cada trecho precisa dar um motivo para continuar assistindo.
+
+**Prompt**
+```
+/vpia-direcao-de-edicao Vídeo para [cliente] SEM roteiro.
+Materiais: [pasta Drive/PC]. Objetivo: [objetivo]. Público: [público]. Marca: [caminho]. Formato: [9:16 | 16:9]. Duração alvo: [s].
+Fase 1, organizar (não edite ainda):
+1) Inventarie todos os arquivos (duração, quem fala, assunto, qualidade do áudio) e transcreva com tempo por palavra.
+2) Agrupe por tema e descarte repetição e conversa fora do assunto.
+3) Roteirize com a skill de roteirização do GitHub usando SÓ falas reais do cliente: gancho (a frase mais forte, para os primeiros 3 s), desenvolvimento em ordem de causa e efeito com informação nova a cada trecho, prova, chamada para ação. Numere cada trecho (ordem de uso) e sugira título.
+4) Avalie se a ordem e a temática fazem sentido e liste o que falta gravar.
+5) Mostre a tabela (nº, arquivo, trecho, tema) e PARE para eu aprovar.
+Fase 2, só depois do meu OK: execute o fluxo completo do Método Vídeo Pro IA (preparo e cor, cortes precisos, legenda, inserções, trilha e mixagem, checklist de entrega), versão v01.
+Sem travessão na tela, nada sobre o rosto, só o logo do cliente.
+```
+
+### Motion só de texto (Sonnet médio (Opus médio se complexo), 9:16, 1:1 ou 16:9)
+**Separe antes:** Texto exato de cada tela; Referências de motion; Arquivo do Figma com a marca; Paleta, fonte e logo; Duração e trilha.
+
+**Passo a passo**
+1. Referências: Anote em números: entrada, saída, duração por tela, tamanho do texto.
+2. Beats: Divida o texto em beats (uma ideia por tela).
+3. Frames brutos no Figma: Um frame por beat ("Beat 01"...), cores só da paleta da marca.
+4. Parar: Avise para você ajustar manualmente.
+5. OK seu: Só depois da sua aprovação segue.
+6. Animar: Transformar em vídeo: entradas e saídas suaves, texto cinético.
+7. Som: Efeito de transição em tudo que se move, a 20% da voz/trilha.
+8. Conferir e entregar: Legibilidade, margens, checklist; versão v01.
+
+**Dicas**
+- Frames primeiro no Figma, vídeo depois do seu OK.
+- Cores só da paleta: fundo claro com texto escuro da marca, ou fundo da marca com texto branco.
+- Entradas que funcionam: wipe diagonal com borda na cor de destaque, deslize lateral com motion blur, palavras subindo por máscara.
+- Elementos entram com mola e leve desfoque e saem mais rápido do que entraram.
+- Listas numeradas (01 a 04), contadores e grade de ícones explicam melhor que texto solto.
+- Misture os tipos de tela: repetir a mesma tela dez vezes vira papel de parede.
+- Efeito sonoro baixo, só nas viradas, sentido e não ouvido.
+- Sem travessão no texto da tela; título nunca abaixo de 100 px em vertical.
+- Mude algo na tela a cada 1 a 3 s (texto, cor, escala, ícone ou plano) para quebrar o padrão previsível; a primeira tela já traz o resultado ou a promessa.
+- Palavra por palavra com destaque de cor na palavra-chave funciona para segurar leitura rápida.
+
+**Prompt**
+```
+/vpia-motion-e-insercoes Motion só de texto para [cliente]. Texto exato: [caminho]. Referências: [caminho/links]. Figma da marca: [link]. Paleta, fonte e logo: [dados]. Formato: [9:16 | 1:1 | 16:9]. Duração: [s]. Trilha: [estilo].
+Fase 1: divida o texto em beats (uma ideia por tela) e monte os frames brutos no Figma, um por beat, nomeados "Beat 01"..., só com cores da paleta e margens seguras. Pare e me avise.
+Fase 2, só depois do meu OK: transforme em vídeo ([motion-graphics | kinetic-typography | hyperframes | remotion]). Entradas por wipe diagonal, deslize com motion blur ou palavras subindo por máscara; mola com leve desfoque na entrada e saída mais rápida; alterne os tipos de tela (lista numerada, contador, grade de ícones). Efeito sonoro a 20% do volume, só nas viradas; trilha 18 a 25 dB abaixo da voz, se houver.
+A primeira tela (3 s) traz o resultado ou a promessa; algo muda na tela a cada 1 a 3 s. Tudo preso aos beats em um arquivo de dados. Sem travessão. Entregue v01 e rode o checklist de entrega.
+```
+
+### Só animação (Opus médio (ou Sonnet médio), 9:16, 1:1 ou 16:9)
+**Separe antes:** Briefing da mensagem e do público; Texto ou roteiro de narração; Marca (cores, fontes, logo); Referências de estilo; Locução: sua voz ou voz sintética.
+
+**Passo a passo**
+1. Mensagem: O que a pessoa deve sentir ou fazer no fim.
+2. Storyboard: Cenas em beats com texto, visual e duração; frames no Figma.
+3. Aprovação: Você ajusta e aprova o storyboard.
+4. Animação por código: Cenas animadas (Remotion, HyperFrames ou motion graphics) com elementos da marca: gráficos, ícones, números, mapas.
+5. Locução: Sua voz gravada ou voz sintética em português do Brasil; sincronize pela fala.
+6. Trilha e SFX: Música 18 a 25 dB abaixo da voz, efeitos a 20% nas viradas.
+7. Renderizar mudo e mixar: Vídeo mudo no editor e mixagem no ffmpeg para controlar cada volume.
+8. Checklist e entrega: Texto, margens, áudio, formato; versão v01.
+
+**Dicas**
+- Sem footage: tudo é desenhado, então a marca precisa estar nos tokens (cores, fontes, logo).
+- Cada elemento nasce numa frase da narração, nunca num segundo chutado.
+- Misture tipos de cena: conceito, lista, número, gráfico de barra, grade de ícones.
+- Renderize o vídeo mudo e mixe o áudio no ffmpeg: mais rápido e preciso.
+- Voz a -14 LUFS e música 18 a 25 dB abaixo, ducking quando fala.
+- Ferramenta paga de geração de vídeo (Higgsfield) só se você pedir; o padrão é animação por código.
+- Ouça no fone e no alto-falante do celular antes de entregar.
+- Gancho nos primeiros 3 s (resultado ou promessa) e mudança de cena a cada 1 a 3 s em curto; em longo, reengaje a cada poucos minutos com virada, dado ou cena nova.
+- J-cut e L-cut também valem na animação: a narração da próxima cena entra antes da imagem para a transição não parecer corte seco.
+
+**Prompt**
+```
+/vpia-motion-e-insercoes Vídeo só de animação (sem gravação) para [cliente]. Mensagem: [o que a pessoa deve sentir ou fazer]. Público: [público]. Roteiro/narração: [caminho]. Marca: [cores hex, fontes, logo]. Referências: [caminho/links]. Formato: [9:16 | 1:1 | 16:9]. Duração: [s]. Locução: [minha voz em [arquivo] | voz sintética pt-BR].
+Fase 1: monte o storyboard em beats (texto, visual, duração) com frames no Figma, só com a paleta da marca. Pare para eu aprovar.
+Gancho: resultado ou promessa nos primeiros 3 s. Fase 2, depois do OK: anime por código ([remotion | hyperframes | motion-graphics]); cada elemento ancorado a uma frase da narração em um arquivo de dados; alterne tipos de cena (conceito, lista numerada, contador, gráfico, grade de ícones); entradas com mola e leve desfoque, saída mais rápida.
+Áudio: voz a -14 LUFS, música 18 a 25 dB abaixo com ducking, efeitos a 20% nas viradas; renderize o vídeo mudo e mixe no ffmpeg.
+Não use geração de vídeo paga sem eu pedir. Sem travessão. Entregue v01 com o checklist de entrega.
+```
