@@ -95,3 +95,5 @@ Ver `references/prompts-prontos.md`.
 - `references/criterios-por-cliente.md`: resumo das regras de Italínea Pétala, Criare, Todeschini, Trac-Vel, Perfil CG, Le Boutique, Eletromegaluz, Jamil e Renan.
 - `references/materiais-completos.md`: cada material com passo a passo, critérios de composição, dicas e prompt completo.
 - Vídeo: usar as skills do curso `video-pro-*` (direção criativa, cortes e ritmo, legendas, tipografia, recortes, 3D, acabamento). O pedido segue os 5 blocos do curso (Material, Objetivo, Execução, Identidade, Limites); cortar silêncio com respiro e mapa de cortes aprovado antes, sem corte bruto e sem exportar antes do OK.
+- `references/variar-layout-e-destaque.md`: quando e como variar layout e destaque (peças seguidas, carrossel, destaque de texto) e a tabela de variedade antes de entregar.
+- `references/fonte-do-cliente.md` e `ferramentas/instalar_fonte.py`: usar fonte baixada do cliente. Figma pelo conector não carrega fonte (usar Figtree provisória e avisar quais textos reaplicar); em imagem por código, Remotion, HTML, CapCut e PowerPoint, instalar ou embutir o arquivo e conferir o nome da família.
