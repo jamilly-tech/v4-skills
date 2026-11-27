@@ -63,6 +63,9 @@ def main():
     projeto = None
     if "--projeto" in sys.argv:
         projeto = Path(sys.argv[sys.argv.index("--projeto") + 1])
+    biblioteca = None
+    if "--cliente" in sys.argv:
+        biblioteca = Path.home() / ".claude" / "fonts" / sys.argv[sys.argv.index("--cliente") + 1]
     arqs = [alvo] if alvo.is_file() else sorted(p for p in alvo.rglob("*") if p.suffix.lower() in EXT)
     if not arqs:
         print("Nenhuma fonte encontrada em", alvo)
@@ -74,6 +77,10 @@ def main():
             continue
         fam, estilo, dest = instalar(a)
         print(f"Instalada: {a.name} -> família '{fam}', estilo '{estilo}'")
+        if biblioteca:
+            biblioteca.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(a, biblioteca / a.name)
+            print("  Biblioteca permanente:", biblioteca)
         if projeto:
             pasta = projeto / "public" / "fonts"
             pasta.mkdir(parents=True, exist_ok=True)

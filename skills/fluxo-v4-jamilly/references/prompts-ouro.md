@@ -29,7 +29,8 @@ Prancheta: "DD/MM Tipo NN" (ex.: 01.01 Carrossel 1, 02.01 Estático 2). Um slide
 Referências (siga layout e clima, não copie): [caminho]
 Texto exato (use palavra por palavra): [caminho]
 Imagens (use só estas): [caminho]
-Post [NN] não tem foto: crie o prompt de imagem completo ao lado da prancheta (cenário, luz, lente, enquadramento, cores hex, negativos) e monte a arte com esse espaço reservado.
+Post [NN] não tem foto: crie o prompt de imagem FORA da prancheta, à direita, no frame "Prompt NN". Obedeça a identidade do cliente (o que a marca vende, hex, luz e vetos do Obsidian), no modelo de references/prompt-fora-da-prancheta.md. Sem prompt genérico e sem texto dentro da foto. Monte a arte com a imagem ou um placeholder do mesmo enquadramento.
+Antes de montar, preencha a tabela de variedade (peça, ângulo, forma do título, layout, fundo, imagem, destaque com a palavra e a forma) e corrija as repetições.
 Critérios de composição: arte autêntica e com cara de marca; nenhuma imagem que não condiga com o conteúdo; destaque e respiro no texto (título forte, corpo menor, espaço acima e abaixo, uma palavra-chave em destaque); tudo importante dentro do centro 1080x1080.
 Acabamento premium no padrão Apple: grade clara, margens generosas, poucas cores, chapas sólidas para texto, elementos alinhados, sem vetor decorativo, ícone de linha refinado, degradê nunca sobre o produto.
 Fonte e cores do cliente; se a fonte não existir no Figma, recriar com Figtree copiando métricas e avisar.
@@ -49,8 +50,9 @@ Sem emoji, sem "SWIPE", sem numeração decorativa.
 /fluxo-v4-jamilly Criativos de tráfego para [cliente]. Objetivo: [leads/vendas/visita]. Oferta: [oferta]. Público: [público].
 Referências: [caminho]. Texto exato ([N] peças, uma por bloco): [colar]. Imagens: [caminho].
 Formato 1080x1350 com margem pensando no corte do Facebook 1080x1080: logo, título, CTA e o elemento principal da imagem ficam no centro 1080x1080. Só fita e texto legal podem ficar fora.
-Explico como para um colega: a primeira leitura é o título; a segunda a oferta; a terceira o CTA. Destaque partes do texto (título e corpo) com cor ou peso na linha que já usamos no cliente, no máximo 2 destaques por peça.
-Um único elemento de maior contraste por peça: o CTA, na cor do cliente, visível, texto longo em duas linhas sem encolher a fonte.
+Antes de desenhar, leia a peça em quatro camadas, como nas peças de Italínea, Renan e com a Tati: um trabalho só (objetivo, uma pessoa, um formato); o olho vai título, oferta, CTA; um ou dois destaques na palavra que carrega a ideia, na mesma linha, um tom só; o CTA é o maior contraste, na cor da marca. Um estranho entende o que está à venda em um segundo. Número e condição só se estiverem no texto do cliente.
+Destaque partes do texto (título e corpo) com cor, peso, tarja ou número grande, variando a forma entre peças seguidas, no máximo 2 destaques por peça. Quando todas as condições importam, todas com o mesmo peso.
+Um único elemento de maior contraste por peça: o CTA, na cor do cliente, visível, texto longo em duas linhas sem encolher a fonte. Verde de botão só quando a identidade do cliente pede verde no CTA. Em LP da V4 o botão é verde; aqui não.
 Valores e datas idênticos entre todas as peças. Sem promessa que não esteja no texto.
 Faça SOMENTE o feed. Story depois que eu aprovar.
 ```
@@ -101,9 +103,16 @@ Mobile primeiro, conteúdo visível mesmo sem animar, CTA verde, sem menu no top
 ```
 
 ## 11. Link de aprovação / bio (Haiku médio)
+
+Skill do dia a dia: `link-aprovacao-jamilly`. Ela cria a pasta, preenche o `config.js`, confere e publica. `aprovacao-conteudo-v4og` é o caminho antigo e só vale se a ferramenta `entregar_aprovacao` estiver conectada.
+
 ```
-/aprovacao-conteudo-v4og Link de aprovação de [mês] para [cliente]. Conteúdos: [pasta]. Equipe e e-mails: [lista].
-Mesmo padrão dos anteriores, favicon = logo do cliente, abre em qualquer celular. Publique na Vercel e me dê o link.
+/link-aprovacao-jamilly Link de aprovação de [mês] para [cliente].
+Arquivos: [caminho dos posts/vídeos] (se não disser, procure no registro e em Downloads).
+Legendas exatas: [Doc/nota/caminho].
+E-mails: use os do registro; adicione: [extras].
+Logo: do registro ou [caminho]. Favicon = logo do cliente.
+Publique na Vercel e me devolva o link.
 ```
 ```
 /fluxo-v4-jamilly Link da bio de [cliente]. Links: [lista]. Identidade: [hex, fonte, logo]. Página leve, botões grandes, CTA verde, favicon = logo, publicar na Vercel.

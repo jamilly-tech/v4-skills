@@ -79,7 +79,7 @@ Modelo: Sonnet médio. Formato: 1080x1350.
 2. Hierarquia: Primeira leitura: título; segunda: apoio; terceira: CTA ou assinatura.
 3. Imagem: Foto inteira de fundo ou recorte limpo; overlay de contraste obrigatório sob texto.
 4. Texto: Destaque e espaçamento: título forte, corpo menor, uma palavra-chave em destaque.
-5. Post sem foto: Claude escreve o prompt de imagem ao lado da prancheta (cenário, luz, lente, enquadramento, cores hex, negativos) e monta a arte.
+5. Post sem foto: Claude escreve o prompt de imagem fora da prancheta, à direita, no frame Prompt NN. O prompt obedece a identidade (produto da marca, hex, luz, vetos). Modelo em references/prompt-fora-da-prancheta.md. Monta a arte com a imagem ou um placeholder do mesmo enquadramento.
 6. Conferir: Margem 1080x1080, leitura em voz alta, imagem sem defeito de IA (mãos, dedos, textura).
 7. Entregar: Figma em camadas editáveis.
 
@@ -93,7 +93,7 @@ Modelo: Sonnet médio. Formato: 1080x1350.
 ```
 /fluxo-v4-jamilly Estático para [cliente], 1080x1350, prancheta "DD/MM Estático NN".
 Texto exato: [caminho]. Imagem: [caminho | sem foto]. Referência: [caminho].
-Sem foto: crie o prompt de imagem completo ao lado da prancheta (cenário, luz, lente, enquadramento, cores hex, negativos) e monte a arte.
+Sem foto: crie o prompt de imagem FORA da prancheta, à direita, no frame "Prompt NN". Obedeça a identidade do cliente (o que a marca vende, cores hex, luz e vetos do Obsidian). Sem prompt genérico. Texto, preço e logo em camada, nunca dentro da foto. Modelo: references/prompt-fora-da-prancheta.md.
 Texto legível com overlay de contraste, destaque de uma palavra-chave, respiro generoso, acabamento premium padrão Apple.
 Entregue em camadas editáveis no Figma.
 
@@ -156,7 +156,7 @@ Modelo: Sonnet médio. Formato: 1080x1350 (corte 1080x1080).
 /fluxo-v4-jamilly Criativos de tráfego para [cliente]. Objetivo: [leads/vendas/visita]. Oferta: [oferta]. Público: [público].
 Referências: [caminho]. Texto exato ([N] peças, uma por bloco): [colar]. Imagens: [caminho].
 Formato 1080x1350 com margem pensando no corte do Facebook 1080x1080: logo, título, CTA e o elemento principal da imagem ficam no centro 1080x1080. Só fita e texto legal podem ficar fora.
-Primeira leitura o título, segunda a oferta, terceira o CTA. Destaque partes do texto (título e corpo) na linha que já usamos no cliente, no máximo 2 destaques por peça.
+Antes de desenhar, leia em quatro camadas: um trabalho só; título, oferta, CTA; um ou dois destaques na palavra, na mesma linha; CTA é o maior contraste, na cor da marca. Um estranho entende a peça em um segundo.
 Um único elemento de maior contraste por peça: o CTA, na cor do cliente, visível; texto longo em duas linhas sem encolher a fonte.
 Valores e datas idênticos entre todas as peças. Sem promessa que não esteja no texto.
 Faça SOMENTE o feed. Story depois que eu aprovar.

@@ -53,7 +53,7 @@ Crie planejamento editorial e briefing pronto para o designer, com texto e refer
 
 - Copy aprovada internamente antes da arte; arte revisada (copy e design) e depois pelo gestor.
 - Rode o checklist do arquivo do cliente.
-- Para link de aprovação do cliente, use a skill `aprovacao-conteudo-v4og`.
+- Para link de aprovação do cliente, use a skill `link-aprovacao-jamilly`. `aprovacao-conteudo-v4og` só se a ferramenta `entregar_aprovacao` estiver conectada.
 
 ## Fontes de método
 

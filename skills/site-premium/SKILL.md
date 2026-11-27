@@ -36,13 +36,13 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind 4 · gsap + @gsap/
 5. Imagens em `public/` (JPG/PNG/AVIF, nunca WebP quando for ir ao Figma); usar `next/image`; foto inteira, sem achatar nem desfocar.
 6. SEO/AEO/GEO: `metadata` (title, description, OG 1200x630, canonical), texto real no HTML, JSON-LD, favicon = logo do cliente, `lang="pt-BR"`.
 7. `npx tsc --noEmit` e `npm run build` até passar; `npm run dev` e conferir no navegador em 1440 e 390 de largura.
-8. Publicar: `vercel --yes`; devolver o link. Se pedirem aprovação do cliente, seguir `aprovacao-conteudo-v4og`.
+8. Publicar: `vercel --yes`; devolver o link. Se pedirem o link de aprovação dos posts, seguir `link-aprovacao-jamilly`.
 
 ## Regras de design e movimento
 - Mobile primeiro; testar 390px. Sem scroll horizontal indesejado.
 - `prefers-reduced-motion` respeitado. Atenção: no PC da Jamilly o Windows tem "reduzir movimento" ligado; não desligar vídeos/revelações por isso (ver memória "Movimento visível no PC dela"): conteúdo essencial nunca fica invisível até animar.
 - Texto sempre legível: overlay sobre foto/3D, nunca coberto, cortado ou sobre objeto.
-- CTA sempre verde, visível, sem emoji. Ícones de linha refinados, não marcadores.
+- CTA verde, visível, sem emoji, nas LPs e links publicados pela V4. Na arte do cliente no Figma, o CTA usa a cor da marca e continua sendo o maior contraste. Ícones de linha refinados, não marcadores.
 - Hierarquia: título forte, respiro generoso, um destaque por seção.
 - 3D leve: `dpr={[1,2]}`, poucos polígonos, `dynamic ssr:false`, fallback estático no mobile fraco.
 - Animar só `transform` e `opacity`. GSAP para scroll/timeline; Framer para entrada/saída de componente; não misturar os dois no mesmo elemento.

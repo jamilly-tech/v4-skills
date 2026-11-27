@@ -15,7 +15,7 @@ Quem vê a peça identifica em 2 segundos que a Trac-Vel tem o componente que el
 3. Todas as artes do mês na pasta antes de passar de etapa.
 4. Dúvida técnica (código, aplicação, termo) vai para o cliente antes de finalizar.
 5. Avisar o grupo quando houver ajuste, campanha no ar ou aprovação pendente. Não citar pessoas da equipe no grupo.
-6. Link de aprovação do mês pela skill `aprovacao-conteudo-v4og` (código `trac-vel`).
+6. Link de aprovação do mês pela skill `link-aprovacao-jamilly` (código `trac-vel`).
 
 ## Texto e imagem casam (regra que mais derruba aprovação)
 

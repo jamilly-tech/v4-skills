@@ -2,6 +2,18 @@
 
 Consolidado das regras de planejamento (regra de variedade), dos feedbacks de Trac-Vel, Criare, Italínea e Pétala e dos carrosséis do AA Rubis.
 
+## Como ler um anúncio antes de desenhar
+O mesmo olhar das peças de Italínea, de Renan e das artes feitas com a Tati. Quatro camadas, nesta ordem:
+
+1. **Um trabalho só.** Objetivo, uma pessoa e um formato. A peça não vende e educa ao mesmo tempo.
+2. **Ordem do olho.** Título, depois oferta, depois CTA. Um estranho entende o que está à venda em um segundo.
+3. **Destaque na palavra.** Um ou dois por peça, na palavra que carrega a ideia, na mesma linha, um tom só.
+4. **O CTA manda.** O maior contraste é o botão, na cor da marca. Nenhum destaque compete com ele.
+
+O que testar em ângulo, sem copiar peça de fora: chamada de benefício, prova, número que já está no texto do cliente, pergunta (no máximo uma a cada três). Comparação e peça "feia" só se a nota do cliente permitir. Trac-Vel, Italínea e Le Boutique não aceitam o que a identidade veta.
+
+Prompt de imagem que falta fica fora da prancheta e obedece a identidade: `references/prompt-fora-da-prancheta.md`.
+
 ## Quando variar
 - **Duas peças seguidas, layouts diferentes**: Nunca repita o layout da peça anterior. Alterne entre os layouts do cliente. (Planejamento, Trac-Vel)
 - **Ângulo e título**: Nenhum ângulo, primeira linha de legenda ou forma de título se repete em peças seguidas. (Planejamento)
@@ -38,5 +50,5 @@ Peça | Ângulo | Forma do título | Layout | Fundo | Imagem | Destaque (palavra
 
 ## Prompt
 ```
-Variedade (vale para este pacote de peças): antes de montar, liste as peças em uma tabela (peça, ângulo, forma do título, layout, fundo, imagem, destaque com a palavra e a forma) e corrija as repetições. Duas peças seguidas nunca com o mesmo layout; ângulo, primeira linha de legenda e forma de título não se repetem em sequência; pergunta no título no máximo em uma de cada três; alterne fundo e composição dentro da identidade do cliente. No carrossel, cada slide interno com um layout diferente e o slide final de interação diferente dos outros carrosséis. Destaque: no máximo dois por peça, só na palavra que carrega a ideia, na mesma linha da frase, em um tom só; varie a forma (cor, peso, tarja, número grande) entre peças seguidas; o CTA continua sendo o maior contraste.
+Variedade (vale para este pacote de peças): antes de montar, liste as peças em uma tabela (peça, ângulo, forma do título, layout, fundo, imagem, destaque com a palavra e a forma) e corrija as repetições. Duas peças seguidas nunca com o mesmo layout; ângulo, primeira linha de legenda e forma de título não se repetem em sequência; pergunta no título no máximo em uma de cada três; alterne fundo e composição dentro da identidade do cliente. No carrossel, cada slide interno com um layout diferente e o slide final de interação diferente dos outros carrosséis. Destaque: no máximo dois por peça, só na palavra que carrega a ideia, na mesma linha da frase, em um tom só; varie a forma (cor, peso, tarja, número grande) entre peças seguidas; o CTA continua sendo o maior contraste, na cor da marca. Se faltar foto, o prompt fica fora da prancheta, no frame Prompt NN, e obedece a identidade (produto, hex, luz, vetos). Sem prompt genérico e sem texto dentro da foto.
 ```

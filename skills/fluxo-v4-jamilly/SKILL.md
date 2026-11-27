@@ -37,15 +37,15 @@ Entrada: pasta no PC com textos, imagens e referências.
 2. Nomear prancheta: `DD/MM Tipo NN` ex.: `01.01 Carrossel 1`, `03.02 Estático 2` (data, tipo, nº do slide ou do conteúdo).
 3. Nesta etapa só carrossel e estático; vídeos ficam para depois.
 4. Referências da pasta indicada guiam o layout; texto exato da pasta indicada (nunca reescrever); imagens só da pasta indicada.
-5. Post sem foto (ex.: post 07): criar o prompt de imagem ao lado da prancheta e já montar a arte com a imagem gerada/placeholder claro.
+5. Post sem foto (ex.: post 07): escrever o prompt de imagem fora da prancheta, à direita, no frame `Prompt NN`. O prompt obedece a identidade do cliente (o que a marca vende, hex, luz e vetos da nota no Obsidian). Modelo em `references/prompt-fora-da-prancheta.md`. Montar a arte com a imagem gerada ou um placeholder do mesmo enquadramento. Texto, preço e logo ficam em camada, nunca dentro da foto.
 6. Aplicar critérios de arte (seção 6) e o acabamento premium (espaço, chapas, elementos como no padrão Apple).
 7. Entrega no Figma em camadas editáveis + checklist da seção 7.
 
 ## 4. Fluxo Criativos de Tráfego
 Entrada: pasta com textos, imagens e referências + objetivo da campanha.
-1. Ler objetivo, referências, texto exato (e quantas peças) e imagens.
+1. Ler a peça antes de desenhar, em quatro camadas: um trabalho só (objetivo, uma pessoa, um formato); o olho vai do título para a oferta e para o CTA; um ou dois destaques na palavra que carrega a ideia, na mesma linha; o CTA é o maior contraste. É o mesmo olhar das peças de Italínea, Renan e das artes feitas com a Tati. Detalhe em `references/variar-layout-e-destaque.md`.
 2. Feed primeiro em 1080x1350 com margem para o corte do Facebook 1080x1080: logo, CTA, título e o elemento principal da foto ficam dentro do centro 1080x1080.
-3. Destacar partes do texto (título e corpo) no padrão do cliente; um único elemento de maior contraste por peça: o CTA.
+3. Destacar partes do texto (título e corpo) no padrão do cliente; um único elemento de maior contraste por peça: o CTA, na cor da marca. Em LP e link da V4 o botão é verde; na arte do cliente a cor do CTA é a da identidade.
 4. Só depois da aprovação do feed fazer o story 1080x1920 (zonas seguras do Instagram livres).
 5. Se for abrir task: skill `abrir-task-criativo-jamilly`.
 
@@ -57,8 +57,8 @@ Entrada: pasta com textos, imagens e referências + objetivo da campanha.
 
 ## 6. LPs e links
 - Base que ela der + skill `greatpages-lp` para GreatPages (bloco único, tag V4, SEO/OG).
-- Dinâmica/complexa: `site-premium`. Aprovação/bio: `aprovacao-conteudo-v4og` (Haiku médio).
-- Toda página: SEO/AEO/GEO, favicon = logo do cliente, CTA verde, sem menu no topo, mobile conferido.
+- Dinâmica/complexa: `site-premium`. Link de aprovação: `link-aprovacao-jamilly` (Haiku médio). A skill `aprovacao-conteudo-v4og` só entra se a ferramenta `entregar_aprovacao` estiver conectada. Bio: prompt de link da bio no mesmo fluxo.
+- Toda página: SEO/AEO/GEO, favicon = logo do cliente, sem menu no topo em LP de ação, mobile conferido. CTA verde só na LP e no link publicados pela V4. Na arte do cliente, o CTA usa a cor da marca.
 
 ## 7. Checklist antes de enviar (Obsidian: "Alterações mais pedidas")
 - Li o pedido literal e só mexi no que foi pedido
@@ -95,5 +95,6 @@ Ver `references/prompts-prontos.md`.
 - `references/criterios-por-cliente.md`: resumo das regras de Italínea Pétala, Criare, Todeschini, Trac-Vel, Perfil CG, Le Boutique, Eletromegaluz, Jamil e Renan.
 - `references/materiais-completos.md`: cada material com passo a passo, critérios de composição, dicas e prompt completo.
 - Vídeo: usar as skills do curso `video-pro-*` (direção criativa, cortes e ritmo, legendas, tipografia, recortes, 3D, acabamento). O pedido segue os 5 blocos do curso (Material, Objetivo, Execução, Identidade, Limites); cortar silêncio com respiro e mapa de cortes aprovado antes, sem corte bruto e sem exportar antes do OK.
-- `references/variar-layout-e-destaque.md`: quando e como variar layout e destaque (peças seguidas, carrossel, destaque de texto) e a tabela de variedade antes de entregar.
-- `references/fonte-do-cliente.md` e `ferramentas/instalar_fonte.py`: usar fonte baixada do cliente. Figma pelo conector não carrega fonte (usar Figtree provisória e avisar quais textos reaplicar); em imagem por código, Remotion, HTML, CapCut e PowerPoint, instalar ou embutir o arquivo e conferir o nome da família.
+- `references/variar-layout-e-destaque.md`: quando e como variar layout e destaque (peças seguidas, carrossel, destaque de texto) e a tabela de variedade antes de entregar. Inclui como ler um anúncio antes de desenhar.
+- `references/prompt-fora-da-prancheta.md`: prompt de imagem à direita da prancheta, obedecendo a identidade do cliente.
+- `references/fonte-do-cliente.md` e `ferramentas/instalar_fonte.py`: fonte do cliente. Procurar SEMPRE antes de substituir: biblioteca C:/Users/Usuario/.claude/fonts, fontes instaladas, pasta do cliente, Drive. Criar a peça por código com a fonte real (HTML + Chrome headless ou Pillow, Remotion em public/fonts) e mandar ao Figma em camadas editáveis (html_to_figma). Única limitação: editar pelo conector texto que já existe no Figma em fonte ausente (Filson, Galano, Loew): recriar com Figtree provisória e avisar, ou refazer por código.
